@@ -9,7 +9,7 @@ Welcome to the **ICT2201-P5-6** Wiki!
 
 ## What is this project?
 
-This project is ...
+This project aims to engage students by providing an interactive and visual way for them to learn coding and computational skills through block-based coding and our web interface.
 
 ## Who is this project for?
 
