@@ -1,2 +1,22 @@
-Welcome to the ICT2201-P5-6 wiki!
+# Home
+Welcome to the **ICT2201-P5-6** Wiki!
 
+### Team Members:
+1. Xavier Lim
+2. Lee Xian Fu
+3. Han En Ding
+4. Jimeno Johanna Charissa Mortel
+5. Carlton Foo
+
+## What is this project?
+
+This project is ...
+
+## Who is this project for?
+
+This project is for ...
+
+***
+Any updates for this project can be found on the pages on the left ->
+
+Provide an introduction of your group’s project and how your team intends to address the problem in your project. You should use the wiki page to document the updates of your project
