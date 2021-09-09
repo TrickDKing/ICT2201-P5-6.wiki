@@ -1,4 +1,3 @@
-# Home
 Welcome to the **ICT2201-P5-6** Wiki!
 
 ### Team Members:
