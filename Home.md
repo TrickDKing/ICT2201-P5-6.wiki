@@ -16,6 +16,6 @@ This project aims to engage students by providing an interactive and visual way 
 This project is mainly targeted at primary school students to teach them programming skills through block-based coding.
 
 ***
-Any updates for this project can be found on the pages on the left ->
+Any updates for this project can be found on the pages on the right ->
 
 Provide an introduction of your group’s project and how your team intends to address the problem in your project. You should use the wiki page to document the updates of your project
