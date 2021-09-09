@@ -9,7 +9,7 @@ Welcome to the **ICT2201-P5-6** Wiki!
 
 ## What is this project?
 
-This project aims to engage students by providing an interactive and visual way for them to learn coding and computational skills through block-based coding and our web interface. We hope to inculcate computational thinking from young, to help students visualise abstract concepts, and also let them apply coding to real-world situations, and make coding fun and creative.
+This project aims to engage students by providing an interactive and visual way for them to learn coding and computational skills through block-based coding and our web interface. We hope to inculcate computational thinking from young, to help students learn about programming concepts such as conditional statements, loops, and simple data structures. Lastly, we aim to make coding fun, interactive, and creative.
 
 ## Who is this project for?
 
