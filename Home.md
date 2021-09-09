@@ -13,7 +13,7 @@ This project is ...
 
 ## Who is this project for?
 
-This project is for ...
+This project is mainly targeted at primary school students to teach them programming skills through block-based coding.
 
 ***
 Any updates for this project can be found on the pages on the left ->
