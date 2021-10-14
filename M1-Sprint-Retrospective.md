@@ -6,7 +6,7 @@
 * The team was cooperative and kept our heads down in finding innovative solutions to design the game.
 * The project team was well-coordinated and kept to the allotted time in meeting deadlines for Milestone 1.
 # What could be improved?
-*SRS could be improved
+* * SRS could be improved
 * * Redefine functional requirements
 * * * Be detailed and accurate
 * * * Clarify and ensure it is what Dr Fauzi wants
